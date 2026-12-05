@@ -4,6 +4,20 @@
 
 This is a growing set of documented examples for practicing the guide's five questions. **An entry is not a verdict that the speaker is a bully or intended to deceive.** We distinguish the original wording, its context, the rhetorical mechanism, contrary evidence, and unresolved questions. We apply the same standard across parties and countries.
 
+## What does “protecting privilege” justify? {#h2hab-contractor-oversight-2026-12-04}
+
+**What changed.** On November 20, [Executive Order 14439](https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-24114.htm) directed federal contractors and subcontractors to report covered congressional requests and follow instructions to withhold communications that the White House or the agency determines are privileged. It directs agencies to consider lawful enforcement, including possible loss of contracts or eligibility for federal work. Those penalties are not automatic.
+
+On December 4, House Judiciary Democrats released a [signed letter dated December 3](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-03-raskin-blumenthal-to-trump-wh-lutnick-doc-blanche-doj-re-rico.pdf). Rep. Jamie Raskin and Sen. Richard Blumenthal asked the administration to rescind the order and preserve contractor communications about congressional cooperation. They alleged witness intimidation and threatened retaliation and raised civil RICO as a possible route to an injunction. The letter is not a subpoena, a lawsuit, or a court finding.
+
+**What the justification does and does not answer.** The order offers a reason for coordination: protecting sensitive executive communications and managing public contracts efficiently. That reason can support a specific, lawful privilege assertion. It does not answer whether particular records are privileged, whether a withholding instruction goes too far, or whether economic pressure deters lawful cooperation. A narrow instruction tied to specified records, with a way to contest it, would support the administration’s explanation. An instruction withholding unprivileged records or a penalty tied to lawful cooperation would strengthen the lawmakers’ concern. Neither outcome was verified in this check.
+
+**What to watch.** The [Fourth Circuit’s ruling in Hengle v. Treppa](https://www.ca4.uscourts.gov/opinions/201062.P.pdf#page=49) is one obstacle to the proposed remedy: that court held that private plaintiffs cannot seek an injunction under civil RICO. As of December 4, the public sources checked did not show a filed challenge, court ruling, or contractor penalty under this order. Raskin’s separate [records request to Hadrian Automation](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-11-23-raskin-to-power-hadrian-re-1789-capital.pdf#page=5) calls for a response by December 7. The deadline alone does not show whether Hadrian complied or was told to withhold anything.
+
+**A calm question.** Which records are being withheld, who determined they are privileged, and how can that determination be tested without penalizing lawful cooperation?
+
+---
+
 ## When “Accountability” Ends the Conversation {#h2hab-floris-benavides-2026-11-02}
 
 **Language Trap Citations · Worked example · November 2026**  
