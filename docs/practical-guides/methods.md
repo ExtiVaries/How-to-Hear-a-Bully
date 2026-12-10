@@ -25,6 +25,25 @@ Facts, interpretations and practical suggestions have different roles. A quotati
 
 Reading a paper is not the same as reproducing its analysis. Where access was incomplete or a finding remains uncertain, the notes say so. Our proposed questions and explanations should be judged alongside their evidence, including evidence that might change the conclusion.
 
+## Check whether accountability actually changed anything {#accountability-outcomes}
+
+*Method addition prepared December 10, 2026. This is a teaching worksheet, not a legal test, a finding of wrongdoing or a quantitative score.*
+
+An investigation, a court order and a remedy are different events. A report may establish serious harm without establishing its cause or a person's liability. A favorable ruling may establish a legal finding without showing that the affected people received relief. Keep four separate evidence fields rather than treating them as automatic stages of success:
+
+- **Documented conduct and harm:** What happened, when, under whose documented authority, and to whom? Record the source, its scope and whether the conduct or harm is alleged, corroborated, disputed or established. Distinguish an agency's action from a named person's decision; document the link before attributing responsibility.
+- **Judicial and other oversight findings:** Identify the deciding body, case or report, exact finding, date, remedy and procedural posture. Distinguish a complaint, preliminary finding, final judgment, appeal, stay, reversal, and an auditor's or inspector general's finding. Do not present an allegation as a finding or an audit as a criminal conviction.
+- **Enforcement and compliance:** Identify who was required to do what, by when, and what records show about implementation. Record compliance as verified, partial, delayed, disputed, not documented, or not applicable, with the date and scope of the evidence. An announcement, referral, order or assessed penalty is not proof that it was implemented, paid or enforced.
+- **Material consequences:** Record separately what changed for affected people and what consequences were actually imposed on institutions or responsible individuals. Look for restored services, reduced exposure, delivered compensation, collected penalties, documented disciplinary action, or recurrence. Record timing, affected population, residual harm and evidence connecting the outcome to the intervention. Do not assume a remedy repaired all earlier harm or that a new policy prevented recurrence.
+
+For each field, retain direct source links, relevant pages or record identifiers, event dates, check dates, contrary evidence and open questions. An unknown outcome is not a zero outcome; state whether records were unavailable, not yet checked, withheld, or did not establish the result. Keep a later correction alongside the earlier dated account. Do not use the number of allegations, lawsuits or announcements as a count of proved violations.
+
+**Fictional practice example:** A public agency suspends an essential service. A court orders it restored. Records confirm that funding was released but some sites still cannot serve new users. Track the suspension, the court's finding, the release of funds and the remaining access gap separately. The court order is real progress in the scenario, but full restoration remains unverified. Evidence of a sanction against an individual would need its own record.
+
+When evidence is missing, seek narrowly scoped, existing public records about official decisions, aggregate service outcomes, implementation and compliance. Avoid private contact details, patient records and other identifying information. Record a request as submitted only when there is submission evidence, and as answered only when the response is received; a denial or unanswered request does not prove the suspected conduct. Seek corrections and lawful institutional remedies, not personal retaliation.
+
+**A question to take away:** “What changed for the people affected, how do we know, and what harm or accountability question remains unresolved?”
+
 ## Check spending authority before accepting a savings claim {#spending-authority}
 
 *A source-checking guide using dated historical records, not a current-outcome tracker or a judgment about whether a program deserves funding. Last checked October 29, 2026. The title describes a general accountability problem; it is not a quotation attributed to Vought or another official.*
