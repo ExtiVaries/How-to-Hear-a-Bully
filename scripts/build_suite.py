@@ -12,8 +12,11 @@ ISSUES = "https://github.com/ExtiVaries/How-to-Hear-a-Bully/issues"
 CRISIS = ROOT / "docs/crisis-guide"
 TRUST = ROOT / "docs/trust-guide"
 SUITE = ROOT / "docs/practical-guides"
+MIDDLE = ROOT / "docs/middle-class"
 COLLECTION = BASE + "practical-guides/"
 MARKDOWN_SOURCES = {
+    "middle-class/index.html": "docs/middle-class/who-is-the-middle-class.md",
+    "middle-class/worksheet.html": "docs/middle-class/worksheet.md",
     "practical-guides/index.html": "docs/practical-guides/homepage.md",
     "practical-guides/methods.html": "docs/practical-guides/methods.md",
     "crisis/index.html": "docs/crisis-guide/why-does-everything-feel-like-a-crisis.md",
@@ -59,6 +62,8 @@ def page(path, title, description, body, current="", schema_type="WebPage"):
               "isAccessibleForFree": True,
               "license": "https://creativecommons.org/licenses/by/4.0/",
               "encoding": {"@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": source_url}}
+    if path.startswith("middle-class/"):
+        schema.pop("license")  # No new reuse grant requested for this companion.
     if schema_type == "CollectionPage":
         schema["@id"] = COLLECTION + "#collection"
         schema["name"] = "Practical Guides"
@@ -152,7 +157,7 @@ def reading(path, source, description, eyebrow, meta, links, extra="", notes=Fal
     if first_section:
         offset = first_section.start()
         rendered = rendered[:offset] + contents(rendered) + rendered[offset:]
-    body = f'''<main id="main-content" class="pg-reading{' pg-notes' if notes else ''}">
+    body = f'''<main id="main-content"{' tabindex="-1"' if path.startswith("middle-class/") else ""} class="pg-reading{' pg-notes' if notes else ''}">
 <header><p class="pg-eyebrow">{eyebrow}</p><h1>{escape(title)}</h1><p class="pg-meta">{meta}</p></header>
 <article aria-label="{escape(title, quote=True)}">{rendered}</article>
 {extra}
@@ -171,7 +176,8 @@ def build():
                  "../trust-guide/who-to-trust-when-it-all-breaks-down.md": "../trust/",
                  "../complain-guide/complain-or-constrain.md": "../complain/",
                  "../complain-guide/protection-and-accountability.md": "../complain/protection.html",
-                 "methods.md": "methods.html"}
+                 "methods.md": "methods.html",
+                 "../middle-class/who-is-the-middle-class.md": "../middle-class/"}
     intro = markdown(intro, hub_links)
     intro = intro.replace("<p>", '<p class="pg-lede">', 1)
     labels = ["Official routes", "Language and power", "Information and action", "Evidence and trust", "Protection and remedies"]
@@ -219,7 +225,16 @@ def build():
              "../crisis-guide/why-does-everything-feel-like-a-crisis-notes.md": "../crisis/notes.html",
              "../crisis-guide/why-does-everything-feel-like-a-crisis.md": "../crisis/",
              "../trust-guide/who-to-trust-when-it-all-breaks-down-notes.md": "../trust/notes.html",
-             "../trust-guide/who-to-trust-when-it-all-breaks-down.md": "../trust/"})
+             "../trust-guide/who-to-trust-when-it-all-breaks-down.md": "../trust/",
+             "../middle-class/worksheet.md": "../middle-class/worksheet.html"})
+    middle_links = {"who-is-the-middle-class.md": "./", "worksheet.md": "worksheet.html",
+                    "../practical-guides/methods.md": "../practical-guides/methods.html"}
+    reading("middle-class/index.html", MIDDLE / "who-is-the-middle-class.md",
+            "Distinguish national income rank, local costs, and household resources with a Baltimore comparison.",
+            "Economic claims", "A How to Hear a Bully companion", middle_links)
+    reading("middle-class/worksheet.html", MIDDLE / "worksheet.md",
+            "Six questions for checking claims about the middle class, with a worked Congressional Budget Office example.",
+            "Economic claims", "A practical worksheet", middle_links)
 
 
 if __name__ == "__main__":

@@ -147,6 +147,8 @@ What can a fair reader conclude? The record supports asking hard questions about
 
 ## Part Three: Why It Works
 
+For a worked example of how an economic label can change the meaning of a claim, see [Who Is the Middle Class?](docs/middle-class/who-is-the-middle-class.md).
+
 **Vague words have uses.** Communication scholars have described how ambiguity lets one message appeal to different audiences at once.[[29]](how-to-hear-a-bully-notes.md#n29) That isn't always sinister. Diplomats rely on it, and so does anyone trying to be polite. It does, however, make denial easy.
 
 **Some phrases are built for deniability.** Philosophers and rhetoric scholars describe coded "dog whistles" that one audience hears differently from another. They describe disclaimers like "I'm not racist, but…" that block a conclusion listeners would otherwise draw, and the old trick of saying something while claiming not to say it ("I'm not saying he's a crook…").[[30]](how-to-hear-a-bully-notes.md#n30) Context decides whether a given phrase is working that way. A disclaimer is not automatic proof of a hidden meaning.
