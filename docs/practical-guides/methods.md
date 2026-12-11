@@ -70,6 +70,10 @@ For each candidate, log its **discovery source**, mechanism, administration, pri
 
 This pilot log records selection, not a comparative count. Future candidates found through the GAO index should record that discovery source even when the decision finds no violation.
 
+## Check an economic claim
+
+The [economic-claim worksheet](../middle-class/worksheet.md) separates income rank, household budgets, and modeled resources. Its worked example distinguishes projected changes from what households actually receive.
+
 ## What the dates mean
 
 Dates identify particular checks, not continuous monitoring.

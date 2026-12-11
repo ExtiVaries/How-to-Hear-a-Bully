@@ -77,3 +77,8 @@ First web edition authorized November 2, 2026. This is civic education, not lega
 ## What Does Protection Justify?
 
 - [Companion](https://extivaries.github.io/How-to-Hear-a-Bully/complain/protection.html) and [source notes](https://extivaries.github.io/How-to-Hear-a-Bully/complain/protection-notes.html): distinguish a protective response from the separate duties to prevent harm and preserve accountability.
+
+## Who Is the Middle Class?
+
+- [Who Is the Middle Class?](https://extivaries.github.io/How-to-Hear-a-Bully/middle-class/): National income rank, local budgets, and projected household resources.
+- [Economic-claim worksheet](https://extivaries.github.io/How-to-Hear-a-Bully/middle-class/worksheet.html): Six checks and a worked CBO example.
