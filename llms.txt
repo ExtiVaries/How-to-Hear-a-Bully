@@ -7,7 +7,7 @@
 - [Collection homepage](https://extivaries.github.io/How-to-Hear-a-Bully/practical-guides/): choose a resource by the question you need to answer.
 - [How we check our work](https://extivaries.github.io/How-to-Hear-a-Bully/practical-guides/methods.html): scope, evidence, review dates, AI assistance, correction routes and project-specific reuse terms.
 - [Methods in Markdown](https://extivaries.github.io/How-to-Hear-a-Bully/docs/practical-guides/methods.md)
-- [Sitemap](https://extivaries.github.io/How-to-Hear-a-Bully/sitemap.xml): the fourteen indexed HTML pages hosted in this project. Middleman has its own hosting and sitemap.
+- [Sitemap](https://extivaries.github.io/How-to-Hear-a-Bully/sitemap.xml): the public reading pages hosted in this project. Middleman has its own hosting and sitemap.
 
 ## Don't Pay a Middleman
 
@@ -24,6 +24,9 @@
 - [Revision ledger](https://extivaries.github.io/How-to-Hear-a-Bully/notes.html#revision-ledger)
 
 Citation: Exti. How to Hear a Bully: Recognizing the Language of Power and Manipulation. Second edition, October 2026. The edition date does not establish when every source was last checked. Historical context includes Thucydides, Confucius, Tacitus, seditious libel and Orwell; political examples include McCarthy, Reid, Trump, Biden and Putin. Apply the same questions to favored and disfavored speakers.
+
+- [Rhetoric in Practice](https://extivaries.github.io/How-to-Hear-a-Bully/rhetoric-examples.html): documented worked examples, alternative readings, and evidence limits.
+- [What Political Violence Data Can and Cannot Tell Us](https://extivaries.github.io/How-to-Hear-a-Bully/Product-A.html): reading comparisons using fictional data.
 
 ## Records transparency tracker
 

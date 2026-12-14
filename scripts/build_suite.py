@@ -157,7 +157,7 @@ def reading(path, source, description, eyebrow, meta, links, extra="", notes=Fal
     if first_section:
         offset = first_section.start()
         rendered = rendered[:offset] + contents(rendered) + rendered[offset:]
-    body = f'''<main id="main-content"{' tabindex="-1"' if path.startswith("middle-class/") else ""} class="pg-reading{' pg-notes' if notes else ''}">
+    body = f'''<main id="main-content"{' tabindex="-1"' if path.startswith("middle-class/") or path == "practical-guides/methods.html" else ""} class="pg-reading{' pg-notes' if notes else ''}">
 <header><p class="pg-eyebrow">{eyebrow}</p><h1>{escape(title)}</h1><p class="pg-meta">{meta}</p></header>
 <article aria-label="{escape(title, quote=True)}">{rendered}</article>
 {extra}
@@ -189,7 +189,7 @@ def build():
     supporting_html = "\n".join(
         f'<section class="pg-methods-link">{markdown(section, hub_links)}</section>'
         for section in supporting.split("\n---\n"))
-    body = f'''<main id="main-content">
+    body = f'''<main id="main-content" tabindex="-1">
 <header class="pg-hero"><p class="pg-eyebrow">Free public resources</p>{intro}</header>
 <div class="pg-grid">{''.join(cards)}</div>
 {supporting_html}

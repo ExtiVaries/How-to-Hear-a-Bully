@@ -38,6 +38,14 @@ Take reported harm seriously, then examine the requested remedy independently. S
 
 ---
 
+## Put the methods into practice
+
+- [Rhetoric in Practice](/How-to-Hear-a-Bully/rhetoric-examples.html): source-linked examples of political language, evidence and open questions. Examples are selected for teaching, not for comparing parties.
+- [What Political Violence Data Can and Cannot Tell Us](/How-to-Hear-a-Bully/Product-A.html): practice comparing definitions and evidence using fictional datasets, not claims about actual groups.
+- [Follow a claim from words to consequences](methods.md#claim-to-consequences): one route through the existing guides, from evaluating a claim to checking whether a remedy helped.
+
+---
+
 ## Check a middle-class claim
 
 Income rank, local costs, and money available for bills answer different questions. [Who Is the Middle Class?](../middle-class/who-is-the-middle-class.md) shows how to tell them apart.

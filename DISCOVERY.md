@@ -1,6 +1,6 @@
 # Making Practical Guides discoverable
 
-The collection address is https://extivaries.github.io/How-to-Hear-a-Bully/practical-guides/. Bully remains at https://extivaries.github.io/How-to-Hear-a-Bully/, Crisis uses https://extivaries.github.io/How-to-Hear-a-Bully/crisis/, and Trust uses https://extivaries.github.io/How-to-Hear-a-Bully/trust/. The eight pages are ordinary HTML with visible text and stable section anchors. Every page advertises its Markdown alternative and sitemap. The collection metadata identifies its four primary projects and a related Plant Climate Map link; article metadata connects each guide to its notes without claiming expert certification. Middleman and Plant Climate Map retain their own hosting and discovery configuration.
+The collection address is https://extivaries.github.io/How-to-Hear-a-Bully/practical-guides/. Bully remains at https://extivaries.github.io/How-to-Hear-a-Bully/, Crisis uses https://extivaries.github.io/How-to-Hear-a-Bully/crisis/, and Trust uses https://extivaries.github.io/How-to-Hear-a-Bully/trust/. The reading pages are ordinary HTML with visible text and stable section anchors. Every page advertises its Markdown alternative and sitemap. The collection metadata identifies its four primary projects and a related Plant Climate Map link; article metadata connects each guide to its notes without claiming expert certification. Middleman and Plant Climate Map retain their own hosting and discovery configuration.
 
 These features help services identify and retrieve the material. They do not guarantee indexing, ranking, inclusion in an AI answer, or an assessment that the guide is impartial. Google says its AI search features use ordinary Search requirements and do not require special AI files or special schema: [Google's AI features guidance](https://developers.google.com/search/docs/appearance/ai-features).
 
@@ -8,7 +8,7 @@ These features help services identify and retrieve the material. They do not gua
 
 Keep the existing Google HTML verification file and Bing XML file in place. The owner previously completed the account-verification steps; rebuilding the collection does not require adding a new property or changing those tokens.
 
-The shared sitemap is https://extivaries.github.io/How-to-Hear-a-Bully/sitemap.xml and lists all eight HTML reading pages. In the existing **URL-prefix property** `https://extivaries.github.io/How-to-Hear-a-Bully/`:
+The shared sitemap is https://extivaries.github.io/How-to-Hear-a-Bully/sitemap.xml and lists the public reading pages. In the existing **URL-prefix property** `https://extivaries.github.io/How-to-Hear-a-Bully/`:
 
 1. In [Google Search Console](https://search.google.com/search-console/), confirm that this sitemap remains submitted. Use URL Inspection for the collection, methods, Crisis guide and notes, and Trust guide and notes if their indexing status needs checking. Request indexing for a newly published page when appropriate; repeated requests do not speed it up. See [Google's recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
 2. In [Bing Webmaster Tools](https://www.bing.com/webmasters/), confirm the same sitemap is registered. [Bing's sitemap guidance](https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/) explains its role in discovery.
@@ -22,14 +22,14 @@ A public HTTP check can establish that pages and verification files are reachabl
 After the changed pages are deployed:
 
 ```sh
-# Preview the eight sitemap URLs without sending a request.
+# Preview the sitemap URLs without sending a request.
 python3 scripts/submit_indexnow.py
 
 # Notify engines once for a changed page (repeat --url if needed).
 python3 scripts/submit_indexnow.py --submit --url https://extivaries.github.io/How-to-Hear-a-Bully/trust/
 ```
 
-`--submit` without `--url` sends all eight sitemap pages. The script checks the live ownership file and that the submitted pages return HTTP 200 before sending. It reports the actual response: 200 means received; 202 means received with key validation pending. Neither means indexed. Submit real changes, not repeated unchanged URLs. IndexNow does not replace the sitemap and Google Search Console workflow.
+`--submit` without `--url` sends all sitemap pages. The script checks the live ownership file and that the submitted pages return HTTP 200 before sending. It reports the actual response: 200 means received; 202 means received with key validation pending. Neither means indexed. Submit real changes, not repeated unchanged URLs. IndexNow does not replace the sitemap and Google Search Console workflow.
 
 ## Search crawling and AI training are separate
 

@@ -53,7 +53,9 @@ On November 2, 2026, U.S. Magistrate Judge Zia Faruqui dismissed the complaints 
 
 **A calm question.** “Which answer do you say was false, what shows the person knew it was false, and what decision could the answer have influenced?”
 
-### Emergency room test · What changed that made action urgent?
+### [Evaluating a change in response](/How-to-Hear-a-Bully/practical-guides/methods.html#evaluating-a-change-in-response)
+
+A longstanding harm can warrant action without a fresh trigger. Here we ask what was documented before, what changed, and how well the evidence supported each decision at the time. Opening an inquiry, filing charges and announcing them are separate decisions.
 
 **Why open the investigation?** On July 16, 2026, President Trump declassified documents related to the 2020 election and publicly called for investigation and prosecution. The next day, FBI Director Kash Patel assigned the case to the Kansas City field office. That sequence documents a change in direction. It does not identify a newly declassified document showing either person knew a 2023 answer was false. [Opinion, pp. 3 and 9](https://storage.courtlistener.com/recap/gov.uscourts.dcd.297839/gov.uscourts.dcd.297839.30.0.pdf#page=9)
 
@@ -218,6 +220,8 @@ Remove the insult and restate the rule neutrally. If consistent application and 
 ---
 
 ## How new examples are added
+
+See the [case-selection policy](/How-to-Hear-a-Bully/practical-guides/methods.html#example-selection) and [report a correction](/How-to-Hear-a-Bully/practical-guides/methods.html#report-a-correction) if a source or conclusion needs updating. For new cases, separately record documented conduct and harm, findings, implementation and material consequences. Say which results are unverified rather than assuming none occurred.
 
 Include the original date and speaker, an accessible primary recording or transcript where possible, the full relevant context, the exact claim (short quotations only), the best-supported classification, an alternative reading, the evidence limits, a calm question readers can use, and a last-checked date. If a claim cannot be verified, do not present it as a confirmed example. Prefer a new entry to silently rewriting an older record; document substantive corrections.
 
