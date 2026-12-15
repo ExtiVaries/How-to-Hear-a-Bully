@@ -16,7 +16,8 @@ PAGES = ["index.html", "notes.html", "practical-guides/index.html",
          "trust/index.html", "trust/notes.html", "pra-release-tracker.html",
          "complain/kmk.html", "complain/index.html", "complain/notes.html",
          "complain/protection.html", "complain/protection-notes.html",
-         "middle-class/index.html", "middle-class/worksheet.html"]
+         "middle-class/index.html", "middle-class/worksheet.html",
+         "rhetoric-examples.html", "Product-A.html"]
 
 
 class Document(HTMLParser):
@@ -86,7 +87,7 @@ def main():
             failures.append(f"{name}: incorrect canonical URL")
         if doc.indexing_blocked:
             failures.append(f"{name}: indexing is blocked by a meta tag")
-        if len(doc.alternates) != 1 or doc.sitemaps != [BASE + "sitemap.xml"]:
+        if len(doc.alternates) != (0 if name == "Product-A.html" else 1) or doc.sitemaps != [BASE + "sitemap.xml"]:
             failures.append(f"{name}: missing Markdown alternative or sitemap discovery link")
         if len(doc.schemas) != 1:
             failures.append(f"{name}: expected one structured-data record")
@@ -94,7 +95,7 @@ def main():
             schema = doc.schemas[0]
             if schema.get("url") != expected or schema.get("isAccessibleForFree") is not True:
                 failures.append(f"{name}: structured data has the wrong page identity or access status")
-            if schema.get("encoding", {}).get("contentUrl") not in doc.alternates:
+            if name != "Product-A.html" and schema.get("encoding", {}).get("contentUrl") not in doc.alternates:
                 failures.append(f"{name}: structured data and Markdown alternative differ")
             if name.startswith(("crisis/", "trust/", "practical-guides/")) and schema.get("license") != "https://creativecommons.org/licenses/by/4.0/":
                 failures.append(f"{name}: original prose must carry the approved CC BY 4.0 metadata")
@@ -161,6 +162,18 @@ def main():
                            ("middle-class/worksheet.html", "./")):
         if target not in docs[source].links:
             failures.append(f"{source}: economic companion link missing: {target}")
+
+    for route in ("Product-A.html", "rhetoric-examples.html"):
+        if "/How-to-Hear-a-Bully/" + route not in docs["practical-guides/index.html"].links:
+            failures.append(f"{route}: collection discovery missing")
+        if BASE + route not in (ROOT / "llms.txt").read_text():
+            failures.append(f"{route}: text-index discovery missing")
+    for anchor in ("claim-to-consequences", "evaluating-a-change-in-response",
+                   "accountability-outcomes", "example-selection", "spending-authority"):
+        if docs["practical-guides/methods.html"].ids.count(anchor) != 1:
+            failures.append(f"Methods: missing or repeated {anchor}")
+    if "practical-guides/methods.html#report-a-correction" not in docs["rhetoric-examples.html"].links:
+        failures.append("Rhetoric in Practice: correction route missing")
 
     sitemap = ET.parse(ROOT / "sitemap.xml")
     locations = [element.text for element in sitemap.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]

@@ -1,6 +1,6 @@
 # How we check our work
 
-*Methods page prepared 9 October 2026. This date describes this page, not a new review of every linked resource.*
+*Methods page first prepared October 9, 2026. Editorial consolidation dated December 11, 2026; this does not renew the research dates of existing cases.*
 
 [Practical Guides](homepage.md) brings together free resources for understanding a situation, checking your options and choosing a next step. The shared aim is to make evidence and limits easy to inspect. No label can guarantee that a resource is unbiased or error-free; readers should be able to question how we reached a conclusion.
 
@@ -24,6 +24,95 @@ The [Bully notes](../../how-to-hear-a-bully-notes.md) include sources, case reco
 Facts, interpretations and practical suggestions have different roles. A quotation establishes wording, not necessarily intent. An observational association does not by itself establish cause. A study of clicks does not measure anxiety, and an official definition does not validate an exercise built around it. The Crisis and Trust guides' invented scenarios are labeled as such.
 
 Reading a paper is not the same as reproducing its analysis. Where access was incomplete or a finding remains uncertain, the notes say so. Our proposed questions and explanations should be judged alongside their evidence, including evidence that might change the conclusion.
+
+## Follow a claim from words to consequences {#claim-to-consequences}
+
+Start with the step that fits your question. For an institutional decision, work through the evidence in this order:
+
+1. **Understand the claim.** [How to Hear a Bully](../../how-to-hear-a-bully.md) examines wording, framing and whose account is supported.
+2. **Establish the situation.** [Crisis](../crisis-guide/why-does-everything-feel-like-a-crisis.md) and [Trust](../trust-guide/who-to-trust-when-it-all-breaks-down.md) help check what happened, who can know and who is affected.
+3. **Examine the exercise of power.** [Complain or Constrain?](/How-to-Hear-a-Bully/complain/) separates the reported harm from authority, proportionality and alternatives.
+4. **Examine the response and earlier inaction.** [Evaluating a Change in Response](#evaluating-a-change-in-response) asks what evidence supported the particular decision at the time.
+5. **Verify the result.** [What Does Protection Justify?](/How-to-Hear-a-Bully/complain/protection.html) explains the accountability questions. [Use the outcomes worksheet](#accountability-outcomes) to separate findings, enforcement and any practical repair.
+
+The [economic worksheet](../middle-class/worksheet.md) and [spending authority check](#spending-authority) are specialist tools, not additional steps everyone must follow.
+
+## Evaluating a Change in Response {#evaluating-a-change-in-response}
+
+*This is an evidence-organizing exercise, not a legal rule, clinical test, or proof of motive.*
+
+**Safety first:** This exercise is for examining decisions and timelines, often after the fact. Never delay protective action in response to an immediate danger or a credible current safety warning to complete it.
+
+**The central question:** **What was documented before, what changed, and how well does the available evidence support the response at that time?**
+
+A response need not be *necessary now* to be legitimate: new resources, improved knowledge, accumulated harm, legal duties, or changing priorities may make discretionary action possible or reasonable. A longstanding problem may have warranted action long before anyone acted. If the record shows no new trigger, judge the response on the existing evidence and ask why the institution did not act sooner. The exercise examines both intervention **and earlier inaction**; it does not treat the status quo as the default correct choice.
+
+### Five questions
+
+1. **What was happening before?** Build a dated baseline from records and relevant firsthand accounts, identifying what each source supports. Which responsible institutional actors knew what and when, who could act, what was done or not done, and what constraints existed? Was the earlier lack of response itself justified? A person who reports harm does **not** owe an explanation for why they reported when they did or why earlier reports went unanswered; direct accountability questions to the institution responsible for its response. This safeguard applies throughout the exercise, including requests for missing information in question 5.
+2. **What changed, or became known?** Distinguish changes in the underlying situation (including accumulating harm); changes in what was reported, measured, discovered or understood; changes in rules, legal powers, resources, deadlines or officeholders; and changes in institutional priorities, public attention or response. A newly discovered fact about old conduct is not a newly committed act. Record the date and source of each change; do not assume a change occurred just because attention increased.
+3. **What did the institution do or fail to do, and what supports it?** Identify the specific decision, decisionmaker, claimed authority, effects and scope. Ask how the evidence and applicable rules support the *particular* response at that time, including why a prior lack of action may have continued. Having authority to act is distinct from using it lawfully or appropriately. Neither a new event nor a new priority automatically justifies every consequence. Assess an inquiry, interim protection and a final sanction separately. A credible report can warrant inquiry or proportionate precaution without establishing every allegation or justifying a final sanction. Consider the measure's scope, duration, reversibility and review as evidence changes.
+4. **What can be compared?** Examine materially similar cases under the relevant law, circumstances and evidence, including cases involving different political or institutional affiliations. Do not manufacture symmetry. If reliable comparators are unavailable, say **“No comparator found”**—that is evidence for neither consistent nor selective treatment.
+5. **What is established, what is contested, and what could change the conclusion?** State the strongest evidence supporting the institution's explanation, the strongest evidence-based concern about its action *or inaction*, and the records that could resolve the disagreement. Record who could provide missing information, whether it was requested, and what response was given. A gap does not prove hidden misconduct, but neither does it erase an institution's responsibility to explain consequential exercises of power, especially when they restrict rights.
+
+### Compact change record
+
+For the first four dimensions, mark **changed**, **not shown**, or **unknown**; give dates, sources and material limits. Use **not shown** for no established change within a stated review, and **unknown** when access or evidence limits prevent assessment. Neither establishes that nothing changed.
+
+| Dimension | Status and dated evidence |
+| --- | --- |
+| Underlying situation, conduct, exposure or accumulated harm | Changed / Not shown / Unknown — |
+| Information known, reported, discovered or corrected | Changed / Not shown / Unknown — |
+| Law, legal authority, resources, deadlines or decisionmakers | Changed / Not shown / Unknown — |
+| Institution's priorities, treatment, attention or previous inaction | Changed / Not shown / Unknown — |
+| The specific response: who did what, under what stated authority, with what effects | Documented / Reported / Unknown for each material claim; note any dispute separately — |
+
+**Write the finding in separate parts:** verified conduct and changes; the institution's stated rationale; what the public record supports or contradicts; unresolved reasons or motives; and the next evidence that could matter. It is legitimate to find a documented inconsistency, an unsubstantiated allegation, a well-supported intervention, or an unresolved question. Do not treat a missing motive finding as uncertainty about conduct that is independently verified.
+
+### Evidence before appearances
+
+The purpose is **not** to make institutions look reassuring, suspicious, or politically balanced. If records establish inconsistent treatment, an unexplained consequential intervention, or an allegation that lacks demonstrated support, name that finding accurately and with its evidentiary limits. If records support a justified or lawful action, say so just as clearly. Suspicious timing can warrant further inquiry but does not by itself establish improper intent. An undisclosed justification may remain unverified, while a documented threat, delay, warning or restriction remains documented. The **same standards** apply regardless of political affiliation; equal scrutiny does not require equivalent findings.
+
+To check motivated reasoning, **first apply the questions to one institutional intervention you welcomed**. Ask whether you would insist on the same evidence and explanatory standard for an intervention you opposed.
+
+### Practice with two fictional cases
+
+**Case A — new capacity, longstanding harm:** A housing inspectorate has known about unsafe wiring in several buildings for years but had no funded inspectors. A new appropriation funds inspections, and the agency begins enforcing an existing safety rule. The rule violations may be longstanding while the capacity to respond changed. Check the appropriations and enforcement records; examine whether the earlier inaction was justified. The change in resources alone does not prove that every enforcement decision was appropriate.
+
+**Case B — unequal treatment with new leadership:** A different inspectorate has records of materially similar violations in multiple buildings. After a leadership change, it fines only the building owned by a public critic, and records show the other buildings were not investigated despite equivalent risks. If the comparisons hold, that disparity is a documented finding requiring explanation. It is not, without additional evidence, proof of the decisionmaker's motive.
+
+Missing comparator records may leave the consistency comparison unresolved; a missing rationale may leave the institution's explanation unresolved. Neither automatically prevents assessing the response using other evidence or erases independently established conduct. The questions identify evidence that could distinguish explanations; they cannot produce unavailable evidence.
+
+*What Actually Changed?* distinguishes announcements, legal status, implementation and practical effects; this exercise examines the support for an institution's action or inaction.
+
+**Scope and review:** This is a reusable method for institutional decisions and responses, not a new H2HaB Language Trap label. It is not a substitute for legal analysis, the collection's existing guide-specific exercises, or emergency guidance. It has not been tested with readers. New real-world examples require independent checks against primary sources, context and separate editorial approval.
+
+## Check whether accountability actually changed anything {#accountability-outcomes}
+
+*This worksheet follows the response check above. It is not a legal test, a finding of wrongdoing or a quantitative score.*
+
+An investigation, a court order and a remedy are different events. A report may establish serious harm without establishing its cause or a person's liability. A favorable ruling may establish a legal finding without showing that the affected people received relief. Keep four separate evidence fields rather than treating them as automatic stages of success:
+
+- **Documented conduct and harm:** What happened, when, under whose documented authority, and to whom? Record the source, its scope and whether the conduct or harm is alleged, corroborated, disputed or established. Distinguish an agency's action from a named person's decision; document the link before attributing responsibility.
+- **Judicial and other oversight findings:** Identify the deciding body, case or report, exact finding, date, remedy and procedural posture. Distinguish a complaint, preliminary finding, final judgment, appeal, stay, reversal, and an auditor's or inspector general's finding. When a ruling changes, record what took effect, when, and why. Keep earlier orders as dated history. Do not present an allegation as a finding or an audit as a criminal conviction.
+- **Enforcement and compliance:** Identify who was required to do what, by when, and what records show about implementation. Record compliance as verified, partial, delayed, disputed, not documented, or not applicable, with the date and scope of the evidence. An announcement, referral, order or assessed penalty is not proof that it was implemented, paid or enforced.
+- **Material consequences:** Record separately what changed for affected people and what consequences were actually imposed on institutions or responsible individuals. Look for restored services, reduced exposure, delivered compensation, collected penalties, documented disciplinary action, or recurrence. Record timing, affected population, residual harm and evidence connecting the outcome to the intervention. Do not assume a remedy repaired all earlier harm or that a new policy prevented recurrence.
+
+For each field, retain direct source links, relevant pages or record identifiers, event dates, check dates, contrary evidence and open questions. An unknown outcome is not a zero outcome; state whether records were unavailable, not yet checked, withheld, or did not establish the result. Keep a later correction alongside the earlier dated account. Do not use the number of allegations, lawsuits or announcements as a count of proved violations.
+
+**Test the timing:** Use the response check above. What changed, if anything, that helps explain when the institution acted? What would waiting have cost, to whom, and what record shows it? A new report or complaint may explain why a decision happened that day without showing why it could not wait. If the record does not establish the cost of delay, leave that question open.
+
+**Fictional practice example:** On May 3, a public agency pauses a service that people need to renew their housing assistance. By May 6, site logs show that people cannot get appointments before their May 10 renewal deadline. The court cites those logs when it orders the agency to restore intake by May 9. The agency releases funds on May 8, but May 10 intake logs show two of five sites still could not accept new applications. Record the changed obligation, the release of funds, and the continuing access gap separately. Check renewal records before saying anyone lost assistance. See [the spending worksheet below](#spending-authority) for the distinction between funds available, obligations, payments, and services delivered.
+
+Try these three alternate outcomes for the same fictional suspension:
+
+- **An order is vacated:** On May 12, the appeals court vacates the order because the plaintiffs lacked standing. Record when the order ceased to govern and that the court did not decide whether the suspension was lawful. Keep the dated evidence of interrupted access and any relief delivered while the order was in effect.
+- **A fine is assessed but not collected:** A regulator's order assesses a $50,000 fine against the agency. After the due date, the collections ledger shows $0 received as of May 31. Record both amounts and the check date. Without a ledger or equivalent evidence, mark collection unverified. A fine paid to the government would still not show that affected people were compensated.
+- **The agency complies without individual sanctions:** The agency's intake logs show all five sites served new applicants by the deadline. Its final review documents no staff sanctions for this case. Record verified institutional compliance and the absence of sanctions within that review's scope; assess any earlier missed renewals separately. If the review is unavailable, mark personal discipline unverified. Neither result establishes individual culpability or innocence.
+
+When evidence is missing, seek narrowly scoped, existing public records about official decisions, aggregate service outcomes, implementation and compliance. Avoid private contact details, patient records and other identifying information. Record a request as submitted only when there is submission evidence, and as answered only when the response is received; a denial or unanswered request does not prove the suspected conduct. Seek corrections and lawful institutional remedies, not personal retaliation.
+
+**A question to take away:** “What changed for the people affected, how do we know, and what harm or accountability question remains unresolved?”
 
 ## Check spending authority before accepting a savings claim {#spending-authority}
 
@@ -61,7 +150,7 @@ Do not stop at an announcement or a favorable opinion. Distinguish availability,
 
 Choose teachable mechanisms with an original record, adequate context, a strong alternative reading, and explicit outcome limits, regardless of party or administration. The [Rubio rhetoric example](/How-to-Hear-a-Bully/rhetoric-examples.html#rubio-visa-label-2025-03-27) and the spending example above were discovered through one administration's directory. This small pilot is illustrative, not representative or comparative; it cannot support prevalence estimates or rankings. Broaden future discovery through [GAO's topic-based Impoundment Control Act index](https://www.gao.gov/legal/appropriations-law/impoundment-control-act), which includes decisions across administrations, including no-violation findings. The index is a discovery channel, not a complete or unbiased sample. A comparable example from another administration needs separate research; do not invent one or force equal counts.
 
-For each candidate, log its **discovery source**, mechanism, administration, primary-source basis, and reason for including or excluding it. Record the source type, event date, document version, last check, finding, alternative reading, and unresolved outcome. A new check date is not a complete audit. Do not import a directory's prose, photographs, counts, or judgments about associates; employment or proximity does not establish personal responsibility. A person's statement, an agency act, and a judicial finding require separate evidence.
+For every new political example and every candidate considered for inclusion, log its **discovery source**, mechanism, administration, primary-source basis, and reason for including or excluding it. Record the source type, event date, document version, last check, finding, alternative reading, and unresolved outcome. A new check date is not a complete audit. Do not import a directory's prose, photographs, counts, or judgments about associates; employment or proximity does not establish personal responsibility. A person's statement, an agency act, and a judicial finding require separate evidence.
 
 | Pilot candidate | Discovery source | Mechanism and administration | Primary-source basis | Inclusion reason |
 | --- | --- | --- | --- | --- |
@@ -96,6 +185,15 @@ Sources and recorded limitations let readers examine the work. Relevant professi
 For Bully, Crisis, Trust or this collection, [open a GitHub issue](https://github.com/ExtiVaries/How-to-Hear-a-Bully/issues). Include the page, the passage or broken link, and a source or explanation of the problem. Posting requires a GitHub account, and issues are public. Do not include private case details, identity documents or passwords.
 
 For Middleman, use its [corrections and feedback page](https://dont-pay-a-middleman.vercel.app/about#contact). Its existing inbox uses an external provider, and messages may be reviewed with AI assistance. Read the privacy and response limits there before sending. Neither route guarantees a reply or urgent help.
+
+### Scope, review and reuse for companion resources
+
+- **[Rhetoric in Practice](/How-to-Hear-a-Bully/rhetoric-examples.html):** selected cases, not a representative sample. Use each entry’s stated source-check window; a wording edit does not refresh its evidence.
+- **[What Political Violence Data Can and Cannot Tell Us](/How-to-Hear-a-Bully/Product-A.html):** a public teaching guide built around fictional datasets, not findings about real groups. The citation demo and other draft materials are not part of the released guide.
+- **[Presidential Records Release & Extension Tracker](/How-to-Hear-a-Bully/pra-release-tracker.html):** dated notices and verified status updates, not a measure of extension frequency. The request-status check and historical case research have different dates.
+- **[Who Is the Middle Class?](/How-to-Hear-a-Bully/middle-class/) and [economic-claim worksheet](../middle-class/worksheet.md):** December 11, 2026 web edition. The Baltimore example illustrates household budgets, not a local definition of class. The worked budget example distinguishes projected resources from cash a household can spend. Review and browser checks do not establish reader-tested effectiveness.
+
+The named reuse grant below does not automatically extend to these companion resources. No additional grant or external expert certification is made by this update.
 
 ## Reading and reuse
 
