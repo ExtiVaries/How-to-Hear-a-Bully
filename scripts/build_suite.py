@@ -15,6 +15,8 @@ SUITE = ROOT / "docs/practical-guides"
 MIDDLE = ROOT / "docs/middle-class"
 COLLECTION = BASE + "practical-guides/"
 MARKDOWN_SOURCES = {
+    "accountability/oregon-warrantless-arrests.html": "docs/accountability/oregon-warrantless-arrests.md",
+    "accountability/omar-warrant-transparency.html": "docs/accountability/omar-warrant-transparency.md",
     "middle-class/index.html": "docs/middle-class/who-is-the-middle-class.md",
     "middle-class/worksheet.html": "docs/middle-class/worksheet.md",
     "practical-guides/index.html": "docs/practical-guides/homepage.md",
@@ -62,7 +64,7 @@ def page(path, title, description, body, current="", schema_type="WebPage"):
               "isAccessibleForFree": True,
               "license": "https://creativecommons.org/licenses/by/4.0/",
               "encoding": {"@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": source_url}}
-    if path.startswith("middle-class/"):
+    if path.startswith(("middle-class/", "accountability/")):
         schema.pop("license")  # No new reuse grant requested for this companion.
     if schema_type == "CollectionPage":
         schema["@id"] = COLLECTION + "#collection"
@@ -157,7 +159,7 @@ def reading(path, source, description, eyebrow, meta, links, extra="", notes=Fal
     if first_section:
         offset = first_section.start()
         rendered = rendered[:offset] + contents(rendered) + rendered[offset:]
-    body = f'''<main id="main-content"{' tabindex="-1"' if path.startswith("middle-class/") or path == "practical-guides/methods.html" else ""} class="pg-reading{' pg-notes' if notes else ''}">
+    body = f'''<main id="main-content"{' tabindex="-1"' if path.startswith(("middle-class/", "accountability/")) or path == "practical-guides/methods.html" else ""} class="pg-reading{' pg-notes' if notes else ''}">
 <header><p class="pg-eyebrow">{eyebrow}</p><h1>{escape(title)}</h1><p class="pg-meta">{meta}</p></header>
 <article aria-label="{escape(title, quote=True)}">{rendered}</article>
 {extra}
@@ -235,6 +237,15 @@ def build():
     reading("middle-class/worksheet.html", MIDDLE / "worksheet.md",
             "Six questions for checking claims about the middle class, with a worked Congressional Budget Office example.",
             "Economic claims", "A practical worksheet", middle_links)
+
+    reading("accountability/oregon-warrantless-arrests.html", ROOT / "docs/accountability/oregon-warrantless-arrests.md",
+            "How a federal court found violations of its Oregon arrest injunction and strengthened reporting and records production.",
+            "Accountability case study", "Evidence and editorial review: 15 December 2026", {},
+            '<p class="pg-endlinks"><a href="../practical-guides/#accountability-case-studies">Back to case studies</a> · <a href="../docs/accountability/oregon-warrantless-arrests.md">Read Markdown</a></p>')
+    reading("accountability/omar-warrant-transparency.html", ROOT / "docs/accountability/omar-warrant-transparency.md",
+            "Which warrant records readers could inspect after the November and December disclosures, and which remained protected.",
+            "Accountability case study", "Evidence and editorial review: 15 December 2026", {},
+            '<p class="pg-endlinks"><a href="../practical-guides/#accountability-case-studies">Back to case studies</a> · <a href="../docs/accountability/omar-warrant-transparency.md">Read Markdown</a></p>')
 
 
 if __name__ == "__main__":

@@ -46,6 +46,15 @@ Take reported harm seriously, then examine the requested remedy independently. S
 
 ---
 
+## Accountability case studies
+
+Two dated examples of what a court order changed, what readers can verify, and what remains unresolved.
+
+- [The court set a limit on warrantless arrests. ICE violated it.](/How-to-Hear-a-Bully/accountability/oregon-warrantless-arrests.html)
+- [A court unsealed search-warrant records. What can readers verify?](/How-to-Hear-a-Bully/accountability/omar-warrant-transparency.html)
+
+---
+
 ## Check a middle-class claim
 
 Income rank, local costs, and money available for bills answer different questions. [Who Is the Middle Class?](../middle-class/who-is-the-middle-class.md) shows how to tell them apart.

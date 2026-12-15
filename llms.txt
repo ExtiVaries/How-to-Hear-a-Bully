@@ -28,6 +28,11 @@ Citation: Exti. How to Hear a Bully: Recognizing the Language of Power and Manip
 - [Rhetoric in Practice](https://extivaries.github.io/How-to-Hear-a-Bully/rhetoric-examples.html): documented worked examples, alternative readings, and evidence limits.
 - [What Political Violence Data Can and Cannot Tell Us](https://extivaries.github.io/How-to-Hear-a-Bully/Product-A.html): reading comparisons using fictional data.
 
+## Accountability case studies
+
+- [The court set a limit on warrantless arrests. ICE violated it.](https://extivaries.github.io/How-to-Hear-a-Bully/accountability/oregon-warrantless-arrests.html): How a federal court found violations of its Oregon arrest injunction and strengthened reporting and records production.
+- [A court unsealed search-warrant records. What can readers verify?](https://extivaries.github.io/How-to-Hear-a-Bully/accountability/omar-warrant-transparency.html): Which warrant records readers could inspect after the November and December disclosures, and which remained protected.
+
 ## Records transparency tracker
 
 - [Presidential Records Release & Extension Tracker](https://extivaries.github.io/How-to-Hear-a-Bully/pra-release-tracker.html): a selected, source-linked register of confirmed PRA review extensions; separates proposed dates from actual publication, with limitations.

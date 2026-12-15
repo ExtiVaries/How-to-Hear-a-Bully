@@ -17,7 +17,9 @@ PAGES = ["index.html", "notes.html", "practical-guides/index.html",
          "complain/kmk.html", "complain/index.html", "complain/notes.html",
          "complain/protection.html", "complain/protection-notes.html",
          "middle-class/index.html", "middle-class/worksheet.html",
-         "rhetoric-examples.html", "Product-A.html"]
+         "rhetoric-examples.html", "Product-A.html",
+         "accountability/oregon-warrantless-arrests.html",
+         "accountability/omar-warrant-transparency.html"]
 
 
 class Document(HTMLParser):
@@ -174,6 +176,17 @@ def main():
             failures.append(f"Methods: missing or repeated {anchor}")
     if "practical-guides/methods.html#report-a-correction" not in docs["rhetoric-examples.html"].links:
         failures.append("Rhetoric in Practice: correction route missing")
+
+    for route in ("accountability/oregon-warrantless-arrests.html",
+                  "accountability/omar-warrant-transparency.html"):
+        if "/How-to-Hear-a-Bully/" + route not in docs["practical-guides/index.html"].links:
+            failures.append(f"{route}: collection navigation missing")
+        if BASE + route not in (ROOT / "llms.txt").read_text():
+            failures.append(f"{route}: text index missing")
+        if "../practical-guides/#accountability-case-studies" not in docs[route].links:
+            failures.append(f"{route}: return link missing")
+        if "license" in docs[route].schemas[0]:
+            failures.append(f"{route}: unexpected new reuse grant")
 
     sitemap = ET.parse(ROOT / "sitemap.xml")
     locations = [element.text for element in sitemap.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
