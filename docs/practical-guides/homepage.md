@@ -48,9 +48,14 @@ Take reported harm seriously, then examine the requested remedy independently. S
 
 ## Accountability case studies
 
-Two dated examples of what a court order changed, what readers can verify, and what remains unresolved.
+Dated examples of what changed, what readers can verify, and what remains unresolved.
+
+### Federal immigration enforcement
 
 - [The court set a limit on warrantless arrests. ICE violated it.](/How-to-Hear-a-Bully/accountability/oregon-warrantless-arrests.html)
+
+### Warrant transparency
+
 - [A court unsealed search-warrant records. What can readers verify?](/How-to-Hear-a-Bully/accountability/omar-warrant-transparency.html)
 
 ---
